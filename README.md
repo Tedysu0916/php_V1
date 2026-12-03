@@ -56,7 +56,7 @@ python test.py --config_file 'path/to/model_dir/configs.yaml'
 
 ## Guidance of experiments
 
-Please download the checkpoints files from [here](https://pan.baidu.com/s/1ortefna6rc186hzTL5-OTw?pwd=qwer) and then release them into ./logs, as follows. 
+Please download the checkpoints files from [here](https://pan.baidu.com/s/1HmhPTBbT3aApBG8vTSaoaQ?pwd=qwer) and then release them into ./logs, as follows. 
 ```
 |-- logs/
 |   |-- <CUHK-PEDES>/
